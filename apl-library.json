@@ -1,0 +1,20 @@
+{
+  "name": "qm_octave",
+  "package": "qm-octave",
+  "version": "1.0.0",
+  "title": "مكتبة qm_octave للغة APL",
+  "description": "مكتبة octave_sdk للغة APL. كلمات عربية للغة APL تلف حزمة octave_sdk.",
+  "entry": "qm_octave_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "qm-octave"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "qm_octave"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-qm_octave"
+}
