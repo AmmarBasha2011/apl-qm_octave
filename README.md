@@ -1,3 +1,5 @@
+Last updated: 2026-12-11
+
 # مكتبة qm_octave للغة APL
 
 مكتبة octave_sdk للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `octave_sdk`.
